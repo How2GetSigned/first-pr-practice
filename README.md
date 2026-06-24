@@ -1,0 +1,14 @@
+# First PR Practice
+
+This is a tiny practice repo for learning the GitHub PR workflow.
+
+## What this repo dose
+
+It contains a simple greeting script and not much else — just enough
+to practice making a change, opening a pull request, and merging it.
+
+## Usage
+
+```
+python greet.py
+```
