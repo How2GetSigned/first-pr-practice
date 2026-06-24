@@ -2,7 +2,7 @@
 
 This is a tiny practice repo for learning the GitHub PR workflow.
 
-## What this repo dose
+## What this repo does
 
 It contains a simple greeting script and not much else — just enough
 to practice making a change, opening a pull request, and merging it.
