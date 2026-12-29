@@ -12,3 +12,11 @@ to practice making a change, opening a pull request, and merging it.
 ```
 python greet.py
 ```
+
+This prints `Hello, world!`. To greet someone else, add their name:
+
+```
+python greet.py Alice
+```
+
+This prints `Hello, Alice!`.
